@@ -7,20 +7,20 @@ export default function Projects() {
     {
       title: "Calculator App",
       image: calculator,
-      liveLink: "#",
-      codeLink: "#",
+      liveLink: "https://calculator-app-six-brown.vercel.app/",
+      codeLink: "https://github.com/soniyapatel24/Calculator_App.git",
     },
     {
       title: "Book Library System",
       image: bookApp,
-      liveLink: "#",
-      codeLink: "#",
+      liveLink: "https://bookmanagement-chi.vercel.app/",
+      codeLink: "https://github.com/soniyapatel24/Book_Recipe_2.0.git",
     },
     {
       title: "Birthday App",
       image: birthdayApp,
-      liveLink: "#",
-      codeLink: "#",
+      liveLink: "https://birthday-project-tz4w.vercel.app/",
+      codeLink: "https://github.com/soniyapatel24/Birthday_Project.git",
     },
   ];
 

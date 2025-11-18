@@ -50,7 +50,9 @@ export default function About() {
 
           {/* Resume Button */}
           <a
-            href="/resume.pdf"
+            href="https://drive.google.com/file/d/1esvmH2ocogazep4tTuOjo4BFcCgSQtk8/view?usp=sharing"
+             target="_blank"
+             rel="noopener noreferrer"
             className="mt-6 inline-block bg-yellow-400 text-black font-semibold px-6 py-3 rounded-lg hover:bg-yellow-500 transition"
           >
             Download Resume

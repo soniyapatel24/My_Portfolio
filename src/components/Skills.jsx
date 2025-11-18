@@ -15,7 +15,8 @@ export default function Skills() {
 
   return (
     <section id="skills" className="min-h-screen bg-gray-100 dark:bg-gray-900 px-6 py-16 flex flex-col">
-      {/* Heading & Description */}
+
+      {/* Heading */}
       <div className="text-center mb-12">
         <h2 className="text-5xl font-bold text-gray-900 dark:text-white mb-2 mt-15">My Skills</h2>
         <p className="text-gray-700 dark:text-gray-300 text-2xl font-bold mt-9">
@@ -23,33 +24,52 @@ export default function Skills() {
         </p>
       </div>
 
-      {/* Two-column Layout */}
-      <div className="flex flex-col md:flex-row items-start justify-center gap-8 ">
-        {/* Left Side Image */}
-        <div className="md:w-1/3 flex justify-end pr-4 ">
+      {/* Main Layout */}
+      <div className="flex flex-col md:flex-row items-start md:items-center justify-center gap-8">
+
+        {/* Left Image */}
+        <div className="md:w-1/3 flex justify-center md:justify-end pr-4">
           <img
             src={Pic}
             alt="Developer"
-            className="w-full max-w-xl h-auto object-contain rounded-lg shadow-lg"
+            className="w-full max-w-sm md:max-w-xl h-auto object-contain rounded-lg shadow-lg"
           />
         </div>
 
-        {/* Right Side Skills Cards */}
-        <div className="md:w-1/3 flex flex-col justify-start pl-4 mt-17">
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        {/* Right Skills Section */}
+        <div className="md:w-1/3 flex flex-col justify-center md:justify-start pl-4">
+
+          {/* Skills Grid */}
+          <div className="grid grid-cols-2 gap-6 w-full">
+
             {skills.map((skill, index) => (
               <div
                 key={index}
-                className="flex items-center gap-4 bg-white dark:bg-gray-800 py-4 px-4 w-40 h-24 rounded-lg shadow hover:scale-105 transition-transform"
+                className="
+                  bg-white dark:bg-gray-800 shadow rounded-lg 
+                  /* Mobile layout */
+                  flex flex-col items-center justify-center py-4 px-4 h-28
+                  /* Laptop layout */
+                  md:flex-row md:items-center md:gap-4 md:h-24 md:w-40
+                  hover:scale-105 transition-transform
+                "
               >
                 {skill.icon}
-                <span className="text-gray-900 dark:text-white font-bold text-base">{skill.skillName}</span>
+
+                <span className="
+                  text-gray-900 dark:text-white font-bold text-sm text-center 
+                  md:text-left md:text-base
+                ">
+                  {skill.skillName}
+                </span>
               </div>
             ))}
+
           </div>
         </div>
       </div>
     </section>
   );
 }
+
 
